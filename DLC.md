@@ -60,8 +60,3 @@ _Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:_
     <span>Home</span>
   </a>
 ```
-Voor de prestaties van dit component heb ik lazy loading geïmplementeerd voor afbeeldingen, zodat deze pas worden geladen wanneer ze binnen het zicht van de gebruiker komen.
-
-Wat betreft progressive enhancement heb ik een semantische HTML-structuur opgezet, wat niet alleen de leesbaarheid van mijn code verbetert, maar ook bijdraagt aan de toegankelijkheid.
-
-De navigatie is ontworpen om responsive te zijn zonder gebruik te maken van media queries. Hierbij is ervoor gezorgd dat het component goed schaalt op verschillende schermformaten, zonder volledig afhankelijk te zijn van CSS voor het responsieve gedrag.
