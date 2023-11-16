@@ -71,6 +71,8 @@ _Performance-test:_
 
 <img width="600" alt="Schermafbeelding 2023-11-16 om 14 50 16" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/2947a42f-0f5b-4d0a-9e6a-ae13c3d3ffdd">
 
+***
+
 _Toegankelijkheidstest:_
 
 <img width="600" alt="Schermafbeelding 2023-11-16 om 15 00 26" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/e7f59eaa-3dbc-45f9-84f9-eca43c7f1a1e">
