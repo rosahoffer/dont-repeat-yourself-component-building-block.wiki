@@ -51,7 +51,7 @@ Voor de prestaties van dit component heb ik lazy loading geïmplementeerd voor a
 
 Wat betreft progressive enhancement heb ik een semantische HTML-structuur opgezet, wat niet alleen de leesbaarheid van mijn code verbetert, maar ook bijdraagt aan de toegankelijkheid.
 
-Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:
+_Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:_
 
 ```html
 <nav aria-label="Main Navigation">
