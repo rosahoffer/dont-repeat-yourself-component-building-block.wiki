@@ -15,9 +15,13 @@ Elk teamlid heeft een specifiek onderdeel op zich genomen, en ik ben verantwoord
 
 Voor het ontwerp van de navigatiebalk heb ik een grondige verkenning uitgevoerd, gebruikmakend van een morphological chart. Hieronder vind je de resultaten van de chart, opgedeeld in Stijl, Indeling, Positionering, Animaties en Inclusiviteit, met elk drie bedachte opties.
 
+**Morphological Chart**
+
 <img width="800" alt="Schermafbeelding 2023-11-16 om 15 32 10" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/e3239143-10c9-4ab9-80e1-9576142814c6">
 
 Na het opstellen van de chart ben ik aan de slag gegaan met het ontwerpen van 8 verschillende variaties voor de navigatiebalk, vormgegeven met behulp van Figma.
+
+**8 Variaties Navigatiebalk**
 
 <img width="1000" alt="Schermafbeelding 2023-11-16 om 12 54 50" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/b540e976-f4f2-41dc-8bb3-568660e44424">
 
@@ -33,6 +37,8 @@ Na het verkrijgen van een positieve beoordeling, ben ik overgegaan tot het maken
 
 Deze aspecten zijn geïntegreerd in mijn ontwerpproces. Hieronder zie je de breakdownschets die ik heb ontworpen voor de navigatiebalk.
 
-<img width="800" alt="Schermafbeelding 2023-11-16 om 15 34 05" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a119da85-da11-4302-94df-9f858f34e280">
+**Breakdownschets Navigatiebalk**
+
+<img width="500" alt="Schermafbeelding 2023-11-16 om 15 34 05" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a119da85-da11-4302-94df-9f858f34e280">
 
 
