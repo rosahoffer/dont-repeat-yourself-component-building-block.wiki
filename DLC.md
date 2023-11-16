@@ -67,6 +67,8 @@ _Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:_
 
 Ik heb het component grondig getest op toegankelijkheid en prestaties door middel van een Lighthouse-test. De resultaten van de prestatietest toonden een score van 100, terwijl de toegankelijkheidstest een score van 93 opleverde. Hieronder zie je de screenshot van de testresultaten:
 
+***
+
 _Performance-test:_
 
 <img width="600" alt="Schermafbeelding 2023-11-16 om 14 50 16" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/2947a42f-0f5b-4d0a-9e6a-ae13c3d3ffdd">
