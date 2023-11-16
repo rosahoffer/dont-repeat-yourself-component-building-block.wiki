@@ -39,6 +39,6 @@ Deze aspecten zijn geïntegreerd in mijn ontwerpproces. Hieronder zie je de brea
 
 **Breakdownschets Navigatiebalk**
 
-<img width="500" alt="Schermafbeelding 2023-11-16 om 15 34 05" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a119da85-da11-4302-94df-9f858f34e280">
+<img width="400" alt="Schermafbeelding 2023-11-16 om 15 34 05" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a119da85-da11-4302-94df-9f858f34e280">
 
 
