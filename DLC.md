@@ -80,6 +80,8 @@ _Toegankelijkheidstest:_
 <img width="600" alt="Schermafbeelding 2023-11-16 om 15 00 26" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/e7f59eaa-3dbc-45f9-84f9-eca43c7f1a1e">
 
 
+***
+
 **Screenreadertest:**
 
 Ook heb ik een screenreadertest uitgevoerd, waarbij de voice-over alle navigatieknoppen keurig benoemde. Hieronder vind je een screenshot van deze voice-over test:
