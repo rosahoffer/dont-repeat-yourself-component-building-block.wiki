@@ -41,4 +41,27 @@ Deze aspecten zijn geïntegreerd in mijn ontwerpproces. Hieronder zie je de brea
 
 <img width="400" alt="Schermafbeelding 2023-11-16 om 15 34 05" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a119da85-da11-4302-94df-9f858f34e280">
 
+## Bouwen
 
+Voor de opzet van de navigatiebalk heb ik Svelte geïnstalleerd in mijn projectdirectory. Alvorens daadwerkelijk met de bouw te beginnen, heb ik de globale CSS toegevoegd die afkomstig was uit het vorige Ulti.TV-project. Hierdoor kan ik het component opbouwen met behulp van eerder gedefinieerde variabelen.
+
+Om de toegankelijkheid te verbeteren, heb ik alt-attributen en ARIA-labels toegevoegd. Daarnaast heb ik een focus state toegevoegd aan de navigatieknoppen, waardoor duidelijk is welke link op dat moment de focus heeft.
+
+Voor de prestaties van dit component heb ik lazy loading geïmplementeerd voor afbeeldingen, zodat deze pas worden geladen wanneer ze binnen het zicht van de gebruiker komen.
+
+Wat betreft progressive enhancement heb ik een semantische HTML-structuur opgezet, wat niet alleen de leesbaarheid van mijn code verbetert, maar ook bijdraagt aan de toegankelijkheid.
+
+Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:
+
+```html
+<nav aria-label="Main Navigation">
+  <a href="/" class="nav-button" aria-label="Home">
+    <img src="/images/home-icon.svg" alt="Home Button Icon" loading="lazy">
+    <span>Home</span>
+  </a>
+```
+Voor de prestaties van dit component heb ik lazy loading geïmplementeerd voor afbeeldingen, zodat deze pas worden geladen wanneer ze binnen het zicht van de gebruiker komen.
+
+Wat betreft progressive enhancement heb ik een semantische HTML-structuur opgezet, wat niet alleen de leesbaarheid van mijn code verbetert, maar ook bijdraagt aan de toegankelijkheid.
+
+De navigatie is ontworpen om responsive te zijn zonder gebruik te maken van media queries. Hierbij is ervoor gezorgd dat het component goed schaalt op verschillende schermformaten, zonder volledig afhankelijk te zijn van CSS voor het responsieve gedrag.
