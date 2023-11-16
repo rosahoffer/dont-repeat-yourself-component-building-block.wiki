@@ -63,16 +63,18 @@ _Hier is een voorbeeld van hoe ik navigatieknoppen heb toegevoegd:_
 
 ## Testen
 
+**Lighthouse-test:**
+
 Ik heb het component grondig getest op toegankelijkheid en prestaties door middel van een Lighthouse-test. De resultaten van de prestatietest toonden een score van 100, terwijl de toegankelijkheidstest een score van 93 opleverde. Hieronder zie je de screenshot van de testresultaten:
 
-**Prestatietest:**
+
 <img width="600" alt="Schermafbeelding 2023-11-16 om 14 50 16" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/2947a42f-0f5b-4d0a-9e6a-ae13c3d3ffdd">
 
 <img width="600" alt="Schermafbeelding 2023-11-16 om 15 00 26" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/e7f59eaa-3dbc-45f9-84f9-eca43c7f1a1e">
 
 
-Ook heb ik een screenreadertest uitgevoerd, waarbij de voice-over alle navigatieknoppen keurig benoemde. Hieronder vind je een screenshot van deze voice-over test:
-
 **Screenreadertest:**
+
+Ook heb ik een screenreadertest uitgevoerd, waarbij de voice-over alle navigatieknoppen keurig benoemde. Hieronder vind je een screenshot van deze voice-over test:
 
 <img width="500" alt="Schermafbeelding 2023-11-16 om 14 40 12" src="https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/assets/112861375/a5f45c43-745c-4219-b662-2f11ade24816">
